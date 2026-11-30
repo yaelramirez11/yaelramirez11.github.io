@@ -48,7 +48,7 @@
       metricFigma: "diseños / variantes en Figma",
       metricQaValue: "QA completo",
       metricQa: "en cada test desde el inicio",
-      croPractice: "Responsabilidades del día a día",
+      croPractice: "Qué hago",
       cro1: "Implementar variantes a partir de especificaciones y Figma (HTML/CSS/JS — principalmente Shopify, también otras plataformas)",
       cro2: "QA manual en desktop y mobile: layout, estados vacíos, casos límite e integridad del control",
       cro3: "Seguir los tests hasta el análisis; cuando una variante gana, el equipo la lleva al 100%",
@@ -56,36 +56,31 @@
       toolsTitle: "Herramientas",
       stackTitle: "Lenguajes y stack",
       stackExtra: "También: REST APIs",
-      proEyebrow: "Producto seleccionado",
-      proTitle: "Aplicación profesional",
-      badgeProduct: "Producto",
+      proEyebrow: "Proyecto",
+      proTitle: "WeddingOS",
+      badgeProduct: "Full-stack",
       weddingBody:
-        "Aplicación web full-stack para la gestión integral de bodas: módulos de invitados, presupuesto y planificación de eventos, arquitectura cliente–servidor con persistencia real y un dashboard interactivo.",
-      wedding1: "Cliente React + Vite + Tailwind con React Router y dashboards modulares",
-      wedding2: "API Node.js / Express, PostgreSQL (Prisma), validación Zod, auth JWT",
-      wedding3: "Recuperación de contraseña por correo (SMTP en producción)",
-      wedding4: "APIs REST y flujo de trabajo con Git / GitHub",
+        "App para organizar bodas: invitados, presupuesto, timeline y planificación. Frontend en React y API en Node con PostgreSQL.",
+      wedding1: "React, Vite, Tailwind y React Router",
+      wedding2: "Node / Express, PostgreSQL (Prisma), JWT",
+      wedding3: "Recuperación de contraseña por correo",
+      wedding4: "APIs REST, Git y GitHub",
       viewApp: "Abrir app",
       viewCode: "Ver código",
-      acadEyebrow: "Portafolio académico",
-      acadTitle: "Proyectos del bootcamp",
-      acadDesc:
-        "Trabajos de curso y proyecto final del programa full-stack de TripleTen — presentados como proyectos académicos.",
+      acadEyebrow: "Bootcamp",
+      acadTitle: "Around the U.S.",
+      acadDesc: "Proyecto final del bootcamp de TripleTen.",
       badgeAcademic: "Académico",
       aroundBody:
-        "Aplicación social para compartir lugares. Frontend en React conectado a una API Express propia y MongoDB. Autenticación JWT, perfiles, tarjetas con likes y borrado solo del propio contenido. Versión final desplegada en una VM de Google Cloud con Nginx, PM2 y HTTPS.",
+        "App para compartir lugares. React + API Express + MongoDB. Auth con JWT, perfiles, likes y permisos. Desplegada en Google Cloud con Nginx, PM2 y HTTPS.",
       around1: "API REST con validación Celebrate/Joi",
-      around2: "Autenticación JWT + bcrypt y rutas protegidas",
-      around3: "Despliegue en producción: Nginx, PM2, Let’s Encrypt",
-      uclBody:
-        "Frontend en React + Vite para seguir partidos estilo Champions League: rutas de inicio y calendario, búsqueda, tarjetas, preloader y estados vacíos / no encontrados. Empezó contra football-data.org; mantiene modo mock para iterar la UI sin depender de una API key.",
+      around2: "Auth JWT + bcrypt y rutas protegidas",
+      around3: "Deploy: Nginx, PM2, Let’s Encrypt",
       contactEyebrow: "Contacto",
-      contactTitle: "Hablemos",
-      contactDesc:
-        "Disponible para frontend, full-stack, CRO, Shopify y trabajo web relacionado. Escríbeme por correo, GitHub o Upwork.",
+      contactTitle: "Contacto",
+      contactDesc: "Correo, GitHub o Upwork.",
       emailLabel: "Correo",
       upworkCta: "Ver perfil",
-      backTop: "Volver arriba",
     },
     en: {
       brand: "Yael Ramírez",
@@ -133,7 +128,7 @@
       metricFigma: "Figma designs / variants",
       metricQaValue: "Full QA",
       metricQa: "on every test since day one",
-      croPractice: "Day-to-day responsibilities",
+      croPractice: "What I do",
       cro1: "Implement experiment variants from specs and Figma (HTML/CSS/JS — mostly Shopify, also other platforms)",
       cro2: "Manual QA on desktop and mobile: layout, empty states, edge cases, control integrity",
       cro3: "Follow tests through analysis; when a variant wins, the team rolls it out to 100%",
@@ -141,36 +136,31 @@
       toolsTitle: "Tools",
       stackTitle: "Languages & stack",
       stackExtra: "Also: REST APIs",
-      proEyebrow: "Selected product",
-      proTitle: "Professional application",
-      badgeProduct: "Product",
+      proEyebrow: "Project",
+      proTitle: "WeddingOS",
+      badgeProduct: "Full-stack",
       weddingBody:
-        "Full-stack web application for end-to-end wedding management: guests, budget, and event planning modules, client–server architecture with real data persistence, and an interactive dashboard.",
-      wedding1: "React + Vite + Tailwind client with React Router and modular dashboards",
-      wedding2: "Node.js / Express API, PostgreSQL (Prisma), Zod validation, JWT auth",
-      wedding3: "Password recovery via email (SMTP in production)",
-      wedding4: "REST APIs, Git / GitHub workflow",
+        "Wedding planning app: guests, budget, timeline and planning. React frontend and Node API with PostgreSQL.",
+      wedding1: "React, Vite, Tailwind and React Router",
+      wedding2: "Node / Express, PostgreSQL (Prisma), JWT",
+      wedding3: "Password recovery by email",
+      wedding4: "REST APIs, Git and GitHub",
       viewApp: "Open app",
       viewCode: "View code",
-      acadEyebrow: "Academic portfolio",
-      acadTitle: "Bootcamp projects",
-      acadDesc:
-        "Capstone and coursework from the TripleTen full-stack program — presented as academic work.",
+      acadEyebrow: "Bootcamp",
+      acadTitle: "Around the U.S.",
+      acadDesc: "Final project from the TripleTen bootcamp.",
       badgeAcademic: "Academic",
       aroundBody:
-        "Social place-sharing application. React frontend connected to a custom Express API and MongoDB. JWT authentication, profiles, cards with likes, and ownership-based delete permissions. Final version deployed on a Google Cloud VM with Nginx, PM2, and HTTPS.",
+        "Place-sharing app. React + Express API + MongoDB. JWT auth, profiles, likes and permissions. Deployed on Google Cloud with Nginx, PM2 and HTTPS.",
       around1: "REST API with Celebrate/Joi validation",
       around2: "JWT + bcrypt auth and protected routes",
-      around3: "Production deploy: Nginx, PM2, Let’s Encrypt",
-      uclBody:
-        "React + Vite frontend for following Champions League–style matches: home and fixtures routes, search, cards, preloader, and empty / not-found states. Started against football-data.org; kept a mock-data mode to iterate on UI without depending on an API key.",
+      around3: "Deploy: Nginx, PM2, Let’s Encrypt",
       contactEyebrow: "Contact",
-      contactTitle: "Let’s talk",
-      contactDesc:
-        "Available for frontend, full-stack, CRO, Shopify, and related web work. Reach me through email, GitHub, or Upwork.",
+      contactTitle: "Contact",
+      contactDesc: "Email, GitHub or Upwork.",
       emailLabel: "Email",
       upworkCta: "View profile",
-      backTop: "Back to top",
     },
   };
 
@@ -237,12 +227,6 @@
       nav?.classList.remove("open");
       navToggle?.setAttribute("aria-expanded", "false");
     });
-  });
-
-  document.getElementById("back-to-top")?.addEventListener("click", (event) => {
-    event.preventDefault();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-    document.getElementById("top")?.focus({ preventScroll: true });
   });
 
   const revealEls = document.querySelectorAll(".reveal");
