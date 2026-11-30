@@ -1,31 +1,22 @@
-# Around the US 🌎📸
-### Plataforma Interactiva de Fotografías
+# Yael Ramírez — Portfolio
 
-**Objetivo**  
-Crear una plataforma web interactiva que permita a los usuarios compartir y descubrir fotografías de los lugares más representativos de Estados Unidos, fomentando la exploración visual del país.
+Personal portfolio site for frontend / CRO work, academic projects, and contact.
 
-**Descripción del desarrollo**  
-Aplicación web completa con sistema de gestión de usuarios y contenido multimedia.  
-Incluye:
-- Autenticación de usuarios
-- Gestión de perfiles personalizados
-- Sistema de interacciones sociales (likes)
-- CRUD completo de fotografías
-- Validaciones robustas en tiempo real
+## Features
 
-**Tecnologías utilizadas**
-- HTML5  
-- CSS3  
-- JavaScript (ES6+)  
-- APIs RESTful  
-- Programación Orientada a Objetos  
-- Diseño Responsive (320px – 1080px)
+- Dark / light theme
+- Spanish / English copy
+- Scroll reveal sections
+- Professional CRO experience, WeddingOS product, academic projects
 
-**Logros técnicos**
-- Sistema de validación de formularios completamente funcional
-- Manejo avanzado de eventos del DOM
-- Arquitectura de clases reutilizable
-- Aplicación de mejores prácticas de desarrollo frontend moderno
+## Run locally
 
-🔗 **Demo en GitHub Pages:**  
-https://yaelramirez11.github.io
+```bash
+python3 -m http.server 3847 --bind 127.0.0.1
+```
+
+Open `http://127.0.0.1:3847`.
+
+## Note
+
+Replace the Upwork link in `index.html` (`#upwork-link`) with your real profile URL if it differs from the placeholder.

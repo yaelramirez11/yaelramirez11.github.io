@@ -1,188 +1,521 @@
 <!DOCTYPE html>
-<html lang="es" class="html">
+<html lang="es" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yael Ramírez | Desarrollador Frontend</title>
+    <meta
+      name="description"
+      content="Yael Ramírez — Full-stack developer. Frontend, backend, databases, and CRO / A/B testing for ecommerce."
+    />
+    <title>Yael Ramírez | Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="index.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("portfolio-theme");
+          var l = localStorage.getItem("portfolio-lang");
+          if (t === "light" || t === "dark")
+            document.documentElement.setAttribute("data-theme", t);
+          if (l === "en" || l === "es")
+            document.documentElement.setAttribute("lang", l);
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="body">
-    <header class="header">
-      <h1 class="titles">Yael Ramírez</h1>
-      <h2 class="subtitle">Desarrollador Frontend</h2>
+  <body>
+    <div id="top" class="page-top" tabindex="-1"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
 
-      <p class="text">
-        Soy Desarrollador Frontend en etapa de crecimiento profesional, con
-        experiencia práctica desarrollando una aplicación web completa desde
-        cero. Mi proyecto principal incluye autenticación de usuarios, gestión
-        de perfiles, consumo de APIs y CRUD de contenido multimedia. Trabajo con
-        HTML5, CSS3 y JavaScript moderno, aplicando buenas prácticas y
-        programación orientada a objetos. Me caracterizo por la disciplina, el
-        trabajo en equipo y la comunicación clara, con enfoque en entender las
-        necesidades del cliente y entregar soluciones funcionales y bien
-        estructuradas.
-      </p>
-
-      <div class="header-actions">
-        <a href="https://github.com/yaelramirez11" target="_blank" class="link"
-          >Ver GitHub</a
+    <header class="nav">
+      <a class="nav-brand" href="#about" data-i18n="brand">Yael Ramírez</a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        data-i18n-aria="menuAria"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary">
+        <a href="#about" data-i18n="navAbout">About me</a>
+        <a href="#studies" data-i18n="navStudies">My studies</a>
+        <a href="#experience" data-i18n="navExperience">My current experience</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button
+          type="button"
+          class="control-btn"
+          id="lang-toggle"
+          aria-label="Switch language"
         >
+          EN
+        </button>
+        <button
+          type="button"
+          class="control-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+        >
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
       </div>
     </header>
 
     <main>
-      <section class="projects">
-        <h2 class="subtitles">Mi trabajo</h2>
-        <article class="project">
-          <h3 class="sub-subtitle">
-            Descripción general del proyecto: Alrededor de los EE.UU.
-          </h3>
-          <div class="description">
-            <img
-              class="image image-vertical"
-              src="./images/Pagina-principal.png"
-              alt="Página principal de Around the US"
-            />
-            <p class="text">
-              Aplicación web desarrollada con React, centrada en la construcción
-              de una interfaz moderna y responsiva. El proyecto prioriza la
-              organización del código, la reutilización de componentes y una
-              navegación clara entre vistas. Se utilizan APIs para la gestión de
-              datos, JavaScript como base del desarrollo y principios de
-              Programación Orientada a Objetos (POO), aplicando buenas prácticas
-              de desarrollo frontend para lograr una experiencia de usuario
-              intuitiva, con especial atención al diseño, la usabilidad y el
-              mantenimiento del proyecto.
-            </p>
-          </div>
-          <p class="sub-subtitle">Funcionalidades</p>
-          <ul class="text">
-            <li>
-              Uso de Git y GitHub para el control de versiones y el trabajo
-              organizado del código.
-            </li>
-            <li>
-              Desarrollo de la interfaz con HTML y CSS modernos, enfocados en un
-              diseño estético, responsivo y consistente.
-            </li>
-            <li>
-              Implementación de Programación Orientada a Objetos (POO) en
-              JavaScript, aplicando principios de organización y reutilización.
-            </li>
-            <li>
-              Uso de clases en JavaScript para estructurar la lógica del
-              frontend.
-            </li>
-            <li>
-              Integración de la API de Tripleten para el almacenamiento y
-              gestión de datos.
-            </li>
-          </ul>
-          <p class="sub-subtitle">Logros</p>
-          <ul class="text">
-            <li>
-              Implementación de formularios interactivos para la edición del
-              perfil de usuario y la creación de nuevas tarjetas
-            </li>
-            <li>
-              Desarrollo de un sistema de autenticación de usuarios que permite
-              modificar la foto de perfil
-            </li>
-            <li>
-              Control de permisos para la eliminación de tarjetas personales,
-              garantizando que solo el usuario propietario pueda eliminarlas
-            </li>
-            <li>
-              Gestión del estado de “me gusta”, permitiendo a cada usuario
-              guardar sus interacciones de forma individual
-            </li>
-          </ul>
-          <div class="gallery-images">
-            <img
-              class="image"
-              src="./images/Formulario.png"
-              alt="Formulario de perfil de usuario"
-            />
-            <img
-              class="image"
-              src="./images/Validacion-de-formulario.png"
-              alt="Validación de formulario"
-            />
-          </div>
-          <p class="subtitles">
-            <strong>Tecnologías:</strong>
+      <!-- ABOUT -->
+      <section class="section hero reveal" id="about">
+        <p class="eyebrow" data-i18n="heroEyebrow">Full-Stack Developer</p>
+        <h1 class="hero-title">
+          <span data-i18n="heroTitle">Yael Ramírez</span>
+        </h1>
+        <p class="lead" data-i18n="heroLead">
+          Full-stack developer with experience in frontend (HTML, CSS, JavaScript,
+          React), backend (Node.js, Express, REST APIs), and databases (PostgreSQL,
+          MongoDB). Over the past year I’ve also worked deeply in CRO —
+          Conversion Rate Optimization: building and validating A/B test variants
+          so ecommerce pages convert better — mostly on Shopify, plus other
+          storefronts, with careful QA and clear collaboration in remote teams.
+        </p>
+        <p class="lang-line" data-i18n="langLine">
+          Languages: Spanish (native) · English (advanced)
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience" data-i18n="ctaExperience"
+            >View experience</a
+          >
+          <a class="btn btn-ghost" href="#contact" data-i18n="ctaContact"
+            >Contact</a
+          >
+        </div>
+        <ul class="stat-row" aria-label="Highlights">
+          <li>
+            <strong>+100</strong>
+            <span data-i18n="statTests">A/B tests shipped</span>
+          </li>
+          <li>
+            <strong>+300</strong>
+            <span data-i18n="statFigma">Figma variants implemented</span>
+          </li>
+          <li>
+            <strong>+800</strong>
+            <span data-i18n="statHours">hrs full-stack bootcamp</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- STUDIES -->
+      <section class="section reveal" id="studies">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="studiesEyebrow">Education</p>
+          <h2 data-i18n="studiesTitle">My studies</h2>
+          <p class="section-desc" data-i18n="studiesDesc">
+            Full-stack web development bootcamp at TripleTen — more than 800
+            hours of structured training in frontend, backend, and deployment.
           </p>
-          <div class="text">
-            <figure>
-              <img src="./images/html5.svg" alt="HTML5" />
-              <figcaption>HTML5</figcaption>
-            </figure>
+        </div>
+        <article class="panel">
+          <div class="panel-top">
+            <h3 data-i18n="tripletenTitle">TripleTen — Web Developer</h3>
+            <span class="badge" data-i18n="badgeBootcamp">+800 hours</span>
+          </div>
+          <p class="muted study-meta" data-i18n="tripletenDates">
+            May 2025 – April 2026 · Credential ID 202601WDES0004118
+          </p>
+          <p data-i18n="tripletenBody">
+            Intensive Web Developer program (more than 800 hours across 19
+            modules): HTML, CSS, responsive design, JavaScript, OOP, React,
+            Node.js, Express, MongoDB, REST APIs, authentication, and a final
+            full-stack project. Skills listed on the certificate include HTML,
+            CSS, DOM, React, Vite, Figma, Node.js, Express.js, MongoDB, REST API,
+            JSON, GitHub, and Jest.
+          </p>
+          <ul class="check-list">
+            <li data-i18n="study1">Frontend foundations, semantics, and responsive UI</li>
+            <li data-i18n="study2">JavaScript, DOM, OOP, and async APIs</li>
+            <li data-i18n="study3">React routing, state, and authenticated frontends</li>
+            <li data-i18n="study4">Node.js / Express, MongoDB, REST, and final project</li>
+          </ul>
+          <figure class="certificate">
+            <a
+              href="./images/tripleten-certificate.png"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="./images/tripleten-certificate.png"
+                alt="TripleTen Web Developer certificate — Yael Alejandro Ramírez Sosa"
+                loading="lazy"
+              />
+            </a>
+            <figcaption data-i18n="certCaption">
+              TripleTen certificate — Web Developer (May 2025 – April 2026)
+            </figcaption>
+          </figure>
+        </article>
+      </section>
 
-            <figure>
-              <img src="./images/css.svg" alt="CSS3" />
-              <figcaption>CSS3</figcaption>
-            </figure>
+      <!-- EXPERIENCE -->
+      <section class="section reveal" id="experience">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="expEyebrow">Professional work</p>
+          <h2 data-i18n="expTitle">My current experience</h2>
+          <p class="section-desc" data-i18n="expDesc">
+            For the past year I have worked as a CRO frontend developer across
+            multiple ecommerce brands — mostly Shopify, plus other platforms:
+            implementing A/B test variants from Figma, running QA, and supporting
+            tests through to live results.
+          </p>
+        </div>
 
+        <article class="panel featured">
+          <div class="panel-top">
+            <h3 data-i18n="croTitle">CRO / A/B testing — ecommerce</h3>
+            <span class="badge badge-live" data-i18n="badgeCurrent">Current</span>
+          </div>
+          <p data-i18n="croBody">
+            CRO (Conversion Rate Optimization) means improving how many visitors
+            complete a goal — usually a purchase — through controlled experiments.
+            I implement and maintain A/B tests for multiple companies inside a CRO
+            agency: product pages, collections, cart, checkout surfaces, and
+            site-wide components, mostly on Shopify and also on other storefronts.
+            Collaboration with designers, analysts, and strategists on data-driven
+            decisions. Client brands are large and easily recognizable; live URLs
+            and screenshots are not shared here under confidentiality.
+          </p>
+          <div class="metric-grid">
+            <div class="metric">
+              <strong>+100</strong>
+              <span data-i18n="metricTests">A/B tests developed</span>
+            </div>
+            <div class="metric">
+              <strong>+300</strong>
+              <span data-i18n="metricFigma">Figma designs / variants</span>
+            </div>
+            <div class="metric">
+              <strong data-i18n="metricQaValue">Full QA</strong>
+              <span data-i18n="metricQa">on every test since day one</span>
+            </div>
+          </div>
+          <h4 data-i18n="croPractice">Day-to-day responsibilities</h4>
+          <ul class="check-list">
+            <li data-i18n="cro1">
+              Implement experiment variants from specs and Figma (HTML/CSS/JS —
+              mostly Shopify, also other platforms)
+            </li>
+            <li data-i18n="cro2">
+              Manual QA on desktop and mobile: layout, empty states, edge cases,
+              control integrity
+            </li>
+            <li data-i18n="cro3">
+              Follow tests through analysis; when a variant wins, the team rolls
+              it out to 100%
+            </li>
+            <li data-i18n="cro4">
+              Coordinate builds, reviews, and handoffs in the team CRO workflow
+            </li>
+          </ul>
+
+          <h4 data-i18n="toolsTitle">Tools</h4>
+          <div class="chip-row">
+            <span class="chip">Visually.io</span>
+            <span class="chip">Convert</span>
+            <span class="chip">Mida</span>
+            <span class="chip">Figma</span>
+            <span class="chip">Slack</span>
+            <span class="chip">Asana</span>
+            <span class="chip">Shopify</span>
+            <span class="chip">Postman</span>
+          </div>
+
+          <h4 data-i18n="stackTitle">Languages &amp; stack</h4>
+          <div class="tech-grid">
             <figure>
-              <img src="./images/javascript.svg" alt="JavaScript" />
+              <img src="./images/html5.svg" alt="" />
+              <figcaption>HTML</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/css.svg" alt="" />
+              <figcaption>CSS</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/javascript.svg" alt="" />
               <figcaption>JavaScript</figcaption>
             </figure>
-
             <figure>
-              <img src="./images/git.svg" alt="Git" />
+              <img src="./images/react.svg" alt="" />
+              <figcaption>React</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/nodejs.svg" alt="" />
+              <figcaption>Node.js</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/express.svg" alt="" class="mark-dark" />
+              <figcaption>Express</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/shopify.svg" alt="" />
+              <figcaption>Shopify</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/vite.svg" alt="" />
+              <figcaption>Vite</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/postgresql.svg" alt="" />
+              <figcaption>PostgreSQL</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/mongodb.svg" alt="" />
+              <figcaption>MongoDB</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/git.svg" alt="" />
               <figcaption>Git</figcaption>
             </figure>
-
             <figure>
-              <img src="./images/github.svg" alt="Github" />
-              <figcaption>Github</figcaption>
-            </figure>
-
-            <figure>
-              <img src="./images/figma.svg" alt="Figma" />
-              <figcaption>Figma</figcaption>
+              <img src="./images/github.svg" alt="" class="mark-mono" />
+              <figcaption>GitHub</figcaption>
             </figure>
           </div>
+          <p class="muted" data-i18n="stackExtra">Also: REST APIs</p>
+        </article>
 
+        <!-- PROFESSIONAL PROJECT -->
+        <div class="section-head section-head-tight reveal">
+          <p class="eyebrow" data-i18n="proEyebrow">Selected product</p>
+          <h2 data-i18n="proTitle">Professional application</h2>
+        </div>
+
+        <article class="panel project-card reveal">
+          <div class="panel-top">
+            <h3>WeddingOS</h3>
+            <span class="badge" data-i18n="badgeProduct">Product</span>
+          </div>
+          <p data-i18n="weddingBody">
+            Full-stack web application for end-to-end wedding management:
+            guests, budget, and event planning modules, client–server
+            architecture with real data persistence, and an interactive
+            dashboard.
+          </p>
+          <ul class="check-list">
+            <li data-i18n="wedding1">
+              React + Vite + Tailwind client with React Router and modular dashboards
+            </li>
+            <li data-i18n="wedding2">
+              Node.js / Express API, PostgreSQL (Prisma), Zod validation, JWT auth
+            </li>
+            <li data-i18n="wedding3">
+              Password recovery via email (SMTP in production)
+            </li>
+            <li data-i18n="wedding4">REST APIs, Git / GitHub workflow</li>
+          </ul>
+          <div class="tech-grid compact">
+            <figure>
+              <img src="./images/react.svg" alt="" />
+              <figcaption>React</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/nodejs.svg" alt="" />
+              <figcaption>Node.js</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/postgresql.svg" alt="" />
+              <figcaption>PostgreSQL</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/tailwind.svg" alt="" />
+              <figcaption>Tailwind</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/vite.svg" alt="" />
+              <figcaption>Vite</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- ACADEMIC -->
+        <div class="section-head section-head-tight reveal">
+          <p class="eyebrow" data-i18n="acadEyebrow">Academic portfolio</p>
+          <h2 data-i18n="acadTitle">Bootcamp projects</h2>
+          <p class="section-desc" data-i18n="acadDesc">
+            Capstone and coursework from the TripleTen full-stack program —
+            presented as academic work.
+          </p>
+        </div>
+
+        <article class="panel project-card reveal">
+          <div class="panel-top">
+            <h3>Around the U.S.</h3>
+            <span class="badge badge-soft" data-i18n="badgeAcademic"
+              >Academic</span
+            >
+          </div>
+          <div class="project-media project-media-single">
+            <img
+              class="shot"
+              src="./images/Pagina-principal.png"
+              alt="Around the U.S. main page"
+              loading="lazy"
+            />
+          </div>
+          <p data-i18n="aroundBody">
+            Social place-sharing application. React frontend connected to a
+            custom Express API and MongoDB. JWT authentication, profiles, cards
+            with likes, and ownership-based delete permissions. Final version
+            deployed on a Google Cloud VM with Nginx, PM2, and HTTPS.
+          </p>
+          <ul class="check-list">
+            <li data-i18n="around1">REST API with Celebrate/Joi validation</li>
+            <li data-i18n="around2">JWT + bcrypt auth and protected routes</li>
+            <li data-i18n="around3">
+              Production deploy: Nginx, PM2, Let’s Encrypt
+            </li>
+          </ul>
+          <div class="tech-grid compact">
+            <figure>
+              <img src="./images/react.svg" alt="" />
+              <figcaption>React</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/express.svg" alt="" class="mark-dark" />
+              <figcaption>Express</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/mongodb.svg" alt="" />
+              <figcaption>MongoDB</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/nodejs.svg" alt="" />
+              <figcaption>Node.js</figcaption>
+            </figure>
+          </div>
           <div class="project-links">
             <a
-              href="https://yaelramirez11.github.io/web_project_around/"
+              class="btn btn-primary"
+              href="https://aroundx.chickenkiller.com"
               target="_blank"
-              class="link"
+              rel="noopener noreferrer"
+              data-i18n="viewApp"
+              >Open app</a
             >
-              Ver aplicación web |
-            </a>
-
             <a
-              href="https://github.com/yaelramirez11/web_project_around"
+              class="btn btn-ghost"
+              href="https://github.com/yaelramirez11/web_project_api_full"
               target="_blank"
-              class="link"
+              rel="noopener noreferrer"
+              data-i18n="viewCode"
+              >View code</a
             >
-              | Ver código
-            </a>
+          </div>
+        </article>
+
+        <article class="panel project-card reveal">
+          <div class="panel-top">
+            <h3>UCL Pulse</h3>
+            <span class="badge badge-soft" data-i18n="badgeAcademic"
+              >Academic</span
+            >
+          </div>
+          <p data-i18n="uclBody">
+            React + Vite frontend for following Champions League–style matches:
+            home and fixtures routes, search, cards, preloader, and empty /
+            not-found states. Started against football-data.org; kept a mock-data
+            mode to iterate on UI without depending on an API key.
+          </p>
+          <div class="tech-grid compact">
+            <figure>
+              <img src="./images/react.svg" alt="" />
+              <figcaption>React</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/vite.svg" alt="" />
+              <figcaption>Vite</figcaption>
+            </figure>
+            <figure>
+              <img src="./images/css.svg" alt="" />
+              <figcaption>CSS</figcaption>
+            </figure>
+          </div>
+          <div class="project-links">
+            <a
+              class="btn btn-primary"
+              href="./ucl-pulse/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="viewApp"
+              >Open app</a
+            >
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/yaelramirez11/UCL-frontend"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="viewCode"
+              >View code</a
+            >
           </div>
         </article>
       </section>
-      <section class="contact">
-        <h2 class="subtitles">Contáctame</h2>
-        <div class="text">
-          <a href="mailto:yaleramso@gmail.com">
-            <img src="./images/gmail.svg" alt="Gmail" />
+
+      <!-- CONTACT -->
+      <section class="section reveal" id="contact">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">Let’s talk</h2>
+          <p class="section-desc" data-i18n="contactDesc">
+            Available for frontend, full-stack, CRO, Shopify, and related web
+            work. Reach me through email, GitHub, or Upwork.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <a
+            class="contact-card"
+            href="mailto:yaleramso@gmail.com"
+            aria-label="Email"
+          >
+            <span class="contact-label" data-i18n="emailLabel">Email</span>
+            <span class="contact-value">yaleramso@gmail.com</span>
           </a>
           <a
-            href="https://www.linkedin.com/in/yael-ram%C3%ADrez-354410263/"
+            class="contact-card"
+            href="https://github.com/yaelramirez11"
             target="_blank"
+            rel="noopener noreferrer"
           >
-            <img
-              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-plain.svg"
-              alt="LinkedIn"
-            />
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">yaelramirez11</span>
           </a>
-          <a href="https://github.com/yaelramirez11" target="_blank">
-            <img src="./images/github.svg" alt="GitHub" />
+          <a
+            class="contact-card"
+            href="https://www.upwork.com/freelancers/~01cc0898acf3874e03?mp_source=share"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="upwork-link"
+          >
+            <span class="contact-label">Upwork</span>
+            <span class="contact-value" data-i18n="upworkCta">View profile</span>
           </a>
         </div>
       </section>
     </main>
+
+    <footer class="footer">
+      <p>
+        © <span id="year"></span> Yael Ramírez ·
+        <a href="#top" id="back-to-top" data-i18n="backTop">Back to top</a>
+      </p>
+    </footer>
+
+    <script src="main.js"></script>
   </body>
 </html>
